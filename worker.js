@@ -150,7 +150,7 @@ export default {
         return jsonResponse({ reply });
       } catch (error) {
         console.error("Workers AI error:", error);
-        return jsonResponse({ error: "unavailable" }, 503);
+        return jsonResponse({ error: "unavailable", detail: String(error) }, 503);
       }
     }
 

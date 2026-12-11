@@ -248,7 +248,10 @@ async function ask(question) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ messages: assistant.history }),
     });
-    if (!response.ok) throw new Error(`chat failed: ${response.status}`);
+    if (!response.ok) {
+      const errBody = await response.text();
+      throw new Error(`chat failed: ${response.status} ${errBody}`);
+    }
     const { reply } = await response.json();
 
     assistant.history.push({ role: "assistant", content: reply });
