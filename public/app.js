@@ -189,6 +189,7 @@ function pickVoice() {
   const voices = synth?.getVoices() ?? [];
   const english = voices.filter((v) => v.lang.toLowerCase().startsWith("en"));
   return (
+    english.find((v) => v.lang.toLowerCase() === "en-my") ??
     english.find((v) => v.lang.toLowerCase() === "en-gb") ??
     english.find((v) => v.lang.toLowerCase().startsWith("en-us")) ??
     english[0] ??
