@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Animal shelter</title>
+    <meta name="description" content="Meet the animals waiting for a home, and talk to our adoption guide." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" data-shelter="name">Animal shelter</a>
+      <nav aria-label="Main">
+        <a href="#animals">Animals</a>
+        <a href="#adopt">How to adopt</a>
+        <a href="#faq">Questions</a>
+        <a href="#contact">Visit us</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1 data-shelter="tagline">Every animal here is waiting for someone to say hello.</h1>
+          <p class="lead">
+            Browse the animals below, or just ask <span data-assistant="name">Jarvis</span>, our voice
+            assistant. Say what you're looking for and it can tell you who is available, who suits your
+            home, and what happens when you adopt.
+          </p>
+          <a class="button" href="#animals">Meet the animals</a>
+        </div>
+
+        <aside class="guide" id="guide" data-state="idle" aria-labelledby="guide-title">
+          <div class="orb-wrap">
+            <button type="button" class="orb" id="orb" aria-label="Talk to the assistant">
+              <span class="ring r1"></span>
+              <span class="ring r2"></span>
+              <span class="ring r3"></span>
+              <span class="core"></span>
+            </button>
+          </div>
+          <div class="guide-body">
+            <h2 id="guide-title">Ask <span data-assistant="name">Jarvis</span></h2>
+            <p id="guide-status" class="status" role="status" aria-live="polite">
+              Tap the circle and ask a question.
+            </p>
+            <p id="you" class="you"></p>
+            <p id="reply" class="reply" aria-live="polite"></p>
+            <form id="ask-form" class="ask-form">
+              <label class="sr-only" for="ask-input">Type your question</label>
+              <input id="ask-input" type="text" maxlength="300" autocomplete="off" placeholder="Or type your question" />
+              <button type="submit" class="button">Ask</button>
+            </form>
+            <div class="options">
+              <label><input type="checkbox" id="speak-toggle" checked /> Speak replies</label>
+              <label id="hands-free-label"><input type="checkbox" id="hands-free" /> Keep listening</label>
+            </div>
+            <p class="fineprint">
+              <span data-assistant="name">Jarvis</span> is an AI and can make mistakes, so check anything
+              important with our staff. Voice input uses your browser's speech service (in Chrome, audio is
+              processed by Google). Please don't share personal details.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="animals" class="section">
+        <div class="section-head">
+          <h2>Animals looking for a home</h2>
+          <div class="chips" id="filters" role="group" aria-label="Filter by animal"></div>
+        </div>
+        <div class="pet-grid" id="pet-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="adopt" class="section section-band">
+        <h2>How adoption works</h2>
+        <ol class="steps" id="steps"></ol>
+        <div class="two-col">
+          <div>
+            <h3>Adoption fees</h3>
+            <dl class="fees" id="fees"></dl>
+          </div>
+          <div>
+            <h3>Good to know</h3>
+            <ul class="plain" id="policies"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <h2>Common questions</h2>
+        <div id="faq-list" class="faq"></div>
+      </section>
+
+      <section id="contact" class="section section-band">
+        <h2>Visit us</h2>
+        <div class="two-col">
+          <div>
+            <h3>Opening hours</h3>
+            <dl class="fees" id="hours"></dl>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p id="address"></p>
+            <p id="contact-lines"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p data-shelter="name">Animal shelter</p>
+    </footer>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "name": "Happy Paws Shelter",
+  "tagline": "Every animal here is waiting for someone to say hello.",
+  "assistant": {
+    "name": "Jarvis",
+    "language": "en-MY"
+  },
+  "address": "Jalan Contoh, Seri Kembangan, Selangor",
+  "hours": [
+    {
+      "days": "Tuesday to Friday",
+      "time": "10:00 AM to 5:00 PM"
+    },
+    {
+      "days": "Saturday and Sunday",
+      "time": "9:00 AM to 6:00 PM"
+    },
+    {
+      "days": "Monday",
+      "time": "Closed"
+    }
+  ],
+  "contact": {
+    "phone": "REPLACE-WITH-YOUR-PHONE",
+    "email": "hello@example.org"
+  },
+  "adoption_steps": [
+    "Meet the animals. Visit during opening hours and spend time with the ones you like.",
+    "Fill in a short adoption form so we can learn about your home and daily routine.",
+    "Chat with one of our staff. We'll help you choose the right match.",
+    "Pay the adoption fee and sign the adoption agreement.",
+    "Take your new family member home. We follow up after two weeks to see how things are going."
+  ],
+  "fees": [
+    {
+      "item": "Dog adoption",
+      "amount": "RM 150"
+    },
+    {
+      "item": "Cat adoption",
+      "amount": "RM 100"
+    },
+    {
+      "item": "Rabbit adoption",
+      "amount": "RM 50"
+    }
+  ],
+  "policies": [
+    "Adopters must be at least 21 years old.",
+    "All animals are vaccinated and dewormed before adoption. Dogs and cats are neutered or spayed, or we book it for you.",
+    "We ask adopters of dogs and cats to keep them safe at home, with a secure fence or window screens.",
+    "If an adoption doesn't work out, the animal can always come back to us."
+  ],
+  "faqs": [
+    {
+      "q": "Can I bring my family and other pets to meet an animal?",
+      "a": "Yes. We encourage it. Please bring everyone who will live with the new pet, and let us know first if you want to introduce a dog you already have."
+    },
+    {
+      "q": "Can I reserve an animal online?",
+      "a": "Not yet. Animals are matched in person, so please visit us and talk to our staff."
+    },
+    {
+      "q": "Do you take in strays or surrendered pets?",
+      "a": "We accept surrenders by appointment, depending on space. Please contact us to arrange it."
+    },
+    {
+      "q": "Can I volunteer?",
+      "a": "Yes. We welcome volunteers for dog walking, cat socialising and weekend events. Ask our staff for the volunteer sign-up."
+    },
+    {
+      "q": "How can I donate?",
+      "a": "Donations of food, blankets and money are all welcome. Ask our staff at the front desk how to give."
+    }
+  ]
+}
