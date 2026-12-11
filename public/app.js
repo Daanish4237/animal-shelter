@@ -187,13 +187,11 @@ function setState(state, message, isError = false) {
 
 function pickVoice() {
   const voices = synth?.getVoices() ?? [];
-  const wanted = (app.shelter?.assistant?.language ?? "en-MY").toLowerCase();
-  // Try exact match first, then language prefix match, then English fallback
+  const english = voices.filter((v) => v.lang.toLowerCase().startsWith("en"));
   return (
-    voices.find((v) => v.lang.toLowerCase() === wanted) ??
-    voices.find((v) => v.lang.toLowerCase().startsWith(wanted.split("-")[0])) ??
-    voices.find((v) => v.lang.toLowerCase().startsWith("en")) ??
-    voices[0] ??
+    english.find((v) => v.lang.toLowerCase() === "en-gb") ??
+    english.find((v) => v.lang.toLowerCase().startsWith("en-us")) ??
+    english[0] ??
     null
   );
 }
