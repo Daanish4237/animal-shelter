@@ -1,7 +1,7 @@
 // worker.js - Cloudflare Worker entry point
 // Serves static assets from public/ and handles POST /api/chat with Workers AI.
 
-const MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8";
+const MODEL = "@cf/meta/llama-3.2-3b-instruct";
 const MAX_TURNS = 8;
 const MAX_CHARS = 500;
 const MAX_REPLY_TOKENS = 220;

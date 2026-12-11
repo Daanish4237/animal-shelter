@@ -10,7 +10,7 @@ import pets from "../../data/pets.json";
 
 // Model names change over time. If this one is retired, pick another text model
 // from the Workers AI catalog and change it here.
-const MODEL = "@cf/meta/llama-3.1-8b-instruct-fp8";
+const MODEL = "@cf/meta/llama-3.2-3b-instruct";
 
 const MAX_TURNS = 8; // how many recent messages to send
 const MAX_CHARS = 500; // per message
